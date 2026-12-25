@@ -1,0 +1,36 @@
+<?php
+
+return [
+    'required' => 'Le champ « :attribute » est obligatoire.',
+    'required_if' => 'Le champ « :attribute » est obligatoire pour une consultation terminée.',
+    'email' => 'Le champ « :attribute » doit être une adresse e-mail valide.',
+    'unique' => 'Cette valeur du champ « :attribute » est déjà utilisée.',
+    'exists' => 'La valeur choisie pour « :attribute » n’est pas valide.',
+    'in' => 'La valeur choisie pour « :attribute » n’est pas valide.',
+    'date' => 'Le champ « :attribute » doit être une date valide.',
+    'before' => 'La date « :attribute » est trop grande.',
+    'after' => 'La date « :attribute » est trop ancienne.',
+    'before_or_equal' => 'La date « :attribute » ne doit pas dépasser la limite autorisée.',
+    'after_or_equal' => 'La date « :attribute » est antérieure à la limite autorisée.',
+    'regex' => 'Le format du champ « :attribute » n’est pas valide.',
+    'string' => 'Le champ « :attribute » doit être un texte.',
+    'boolean' => 'Le champ « :attribute » doit être vrai ou faux.',
+    'confirmed' => 'La confirmation du champ « :attribute » ne correspond pas.',
+    'current_password' => 'Le mot de passe actuel est incorrect.',
+    'max' => ['string' => 'Le champ « :attribute » ne doit pas dépasser :max caractères.', 'array' => 'Maximum :max lignes.'],
+    'min' => ['string' => 'Le champ « :attribute » doit contenir au moins :min caractères.', 'array' => 'Ajoutez au moins :min ligne.'],
+    'password' => [
+        'letters' => 'Le mot de passe doit contenir au moins une lettre.',
+        'numbers' => 'Le mot de passe doit contenir au moins un chiffre.',
+    ],
+    'attributes' => [
+        'nom' => 'nom', 'prenom' => 'prénom', 'date_naissance' => 'date de naissance', 'telephone' => 'téléphone',
+        'email' => 'e-mail', 'groupe_sanguin' => 'groupe sanguin', 'date_inscription' => 'date d’inscription',
+        'patient_id' => 'patient', 'doctor_id' => 'médecin', 'date_heure' => 'date et heure', 'consultation_id' => 'consultation',
+        'date_prescription' => 'date', 'date_creation' => 'date de création', 'specialite' => 'spécialité',
+        'identifiant_pro' => 'identifiant professionnel', 'user_id' => 'compte utilisateur', 'name' => 'nom complet',
+        'password' => 'mot de passe', 'current_password' => 'mot de passe actuel', 'items' => 'médicaments',
+        'items.*.medicament' => 'médicament', 'items.*.posologie' => 'posologie', 'items.*.duree' => 'durée',
+        'etablissement' => 'établissement', 'debut' => 'début', 'fin' => 'fin',
+    ],
+];
